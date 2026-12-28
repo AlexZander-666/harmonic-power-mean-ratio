@@ -16,11 +16,12 @@ The entry [AllDirections132](lean/AllDirections132.lean) also imports the bounda
 
 ## Reproduction
 
-Use Lean and Lake as pinned by lean/lean-toolchain, Git, and Python 3. Run the following in a new checkout, from its root. The first command obtains the locked dependencies and the second rebuilds the local modules serially, checks all public declarations and replays each local module by its exact name.
+Use Lean and Lake as pinned by lean/lean-toolchain, Git, and Python 3. Run the following in a new checkout, from its root. The first command obtains the locked dependencies and the next two commands rebuild the local modules serially, check all public declarations and replay each local module by its exact name.
 
 ```sh
 (cd lean && lake exe cache get)
-python3 -IB check.py
+python3 -IB check.py build
+python3 -IB check.py replay
 ```
 
 A prepared dependency cache may be supplied as lean/.lake/packages instead of the first command. Its nine Git revisions must match lean/lake-manifest.json. The script uses compiled dependencies and rebuilds the project sources. It rejects preexisting local module outputs. It checks the full type of the headline theorem against its contract and records the types and axiom lists of the other public entries for comparison. Use the pinned lean executable on PATH or set LEAN to its absolute path. To build the paper run pdflatex twice on main.tex in paper/.
