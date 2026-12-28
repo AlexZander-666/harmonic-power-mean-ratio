@@ -1,0 +1,13 @@
+name = "HarmonicRatio"
+version = "1.0.0"
+defaultTargets = ["Sharp132"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Sharp132"
+roots = ["AllDirections132", "Boundary132", "BoundaryLimit132", "Center132", "Classification132", "Curvature132", "Domain132", "EdgeLift132", "FaceDecay132", "FaceLimit132", "Hessian132", "Infinite132", "Jensen132", "Kernel132", "Lagrangian132", "Layer132", "LayerOrder132", "LayerRecovery132", "Lift132", "Multiplicity132", "Multiplier132", "Order132", "Profile132", "ProfileTail132", "Regular132", "Sandwich132", "Second132", "Shape132", "Sharp132", "SharpLift132", "Statement132", "Tail132", "Tangent132", "Threshold132", "Turning132", "TwoValue132", "TwoValues132", "WBranches132", "WCount132", "WRoots132", "WTurn132", "ZCross132", "ZShape132", "ZeroFace132"]

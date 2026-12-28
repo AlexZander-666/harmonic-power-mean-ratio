@@ -1,0 +1,220 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Sharp bounds for a ratio of power mean differences with harmonic reference},pdfauthor={Bowen Zuo and Xiaojuan Luo}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\lhead{\small B. Zuo and X. Luo}\rhead{\small Version 1.0.0 \quad \thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\DeclareMathOperator{\sgn}{sgn}
+\allowdisplaybreaks
+\title{\vspace{-14mm}\bfseries Sharp bounds for a ratio of power mean\\ differences with harmonic reference}
+\author{Bowen Zuo \quad and \quad Xiaojuan Luo\\[4pt]
+\small East China University of Science and Technology\\
+\small \texttt{blackwhitez246@gmail.com} \quad \texttt{luoxj@ecust.edu.cn}\\
+\small Correspondence to Xiaojuan Luo}
+\date{}
+\begin{document}
+\maketitle\thispagestyle{fancy}
+\begin{abstract}
+We determine the range endpoints of $(A-H)/(P_p-H)$ for every real order $p$ and every number $n\ge3$ of nonnegative entries, wherever the quotient is defined. Here $A,H,P_p$ denote the arithmetic, harmonic and power means. Two explicit thresholds delimit the interval of orders above one for which both sharp bounds occur on the boundary. In each remaining nontrivial case at most one scalar root is needed. We give all equality cases. A second variation selects the two multiplicities that can attain an extremum at fixed $A,H$. A curvature identity then determines the number and direction of crossings in each profile.
+\end{abstract}
+
+\section{Sharp constants}
+Aliyev, Aliyeva and Guliyeva \cite[Theorem 1.1]{A} treated the quadratic mean and asked in Remark 3.1 for all orders. For a nonconstant $x\in[0,\infty)^n$ put
+\[
+ A=\frac1n\sum_i x_i,\qquad H=\frac{n}{\sum_i x_i^{-1}},\qquad
+ P_p=\left(\frac1n\sum_i x_i^p\right)^{1/p},\qquad R=\frac{A-H}{P_p-H}.
+\]
+Set $H=0$ at a zero entry and $P_0=(\prod_i x_i)^{1/n}$. For $p\le0$ take only positive entries. Indeed, the continuous zero-face extension of either the geometric or a negative-order mean would give a zero denominator. Exclude every zero denominator throughout.
+
+Write $c=1/n$, $d=1-c$. For $a\in(0,1)$ put
+\[
+ \gamma_a=\frac{\log(1/a)}{\log(2-a)},\qquad B_a=a^{1-1/p}\quad(p>0).
+\]
+For $t>1$, write $b=1-a$ and define
+\begin{align*}
+ D&=a+bt,\qquad U=b+at^p,\qquad M=\begin{cases}U^{1/p}&p\ne0,\\t^a&p=0,\end{cases}\\
+ C&=b^2t+b(1+a)+a(1+b)t^p+a^2t^{p-1}.
+\end{align*}
+Whenever $I_a$ occurs below, let $\tau$ be the unique solution in $(1,\infty)$ of
+\begin{equation}\label{root}
+ C M^{1-p}=t+1,\qquad
+ I_a=\frac{(\tau-1)C(\tau)}{\tau^{p+1}-1}.
+\end{equation}
+\begin{theorem}\label{main}
+For $n\ge3$ we have $1<\gamma_d<2<\gamma_c$. The endpoints are given in Table~\ref{tab}. Each finite endpoint is attained. Up to permutation and positive scaling, equality for $I_a$ requires exactly $na$ copies of $\tau$ and $nb$ copies of $1$, and equality for $B_a$ requires $na$ ones and $nb$ zeros. These conditions suffice. At $p=1$ all admissible tuples give equality. At $p=-1$ the domain is empty.
+\end{theorem}
+\begin{table}[ht]
+\centering
+\caption{Endpoints for the harmonic reference. The geometric order is included in the third row.}\label{tab}
+\begin{tabular}{@{}lcc@{}}\toprule
+Order & Infimum & Supremum\\\midrule
+$p<-1$ & $-\infty$ & $I_d$\\
+$p=-1$ & \multicolumn{2}{c}{empty domain}\\
+$-1<p\le0$ & $I_d$ & $+\infty$\\
+$0<p<1$ & $I_d$ & $B_c$\\
+$p=1$ & $1$ & $1$\\
+$1<p<\gamma_d$ & $B_c$ & $I_d$\\
+$\gamma_d\le p\le\gamma_c$ & $B_c$ & $B_d$\\
+$p>\gamma_c$ & $I_c$ & $B_d$\\\bottomrule
+\end{tabular}
+\end{table}
+The case $p=2$ gives $1/\sqrt n$ and $\sqrt{(n-1)/n}$ as in \cite{A}. For $p=1,-1$ the assertions follow by substitution. We assume $p\ne\pm1$ in the proof.
+
+\section{Extrema at fixed arithmetic and harmonic means}
+Fix a positive nonconstant tuple and its sums $S=\sum_i x_i$, $T=\sum_i x_i^{-1}$. Strict Cauchy--Schwarz gives $ST>n^2$. Every tuple in this level set belongs to $[1/T,S]^n$, where the equations are closed conditions. The set is compact. Its two gradients $(1)_i$ and $(-x_i^{-2})_i$ are independent since a constant tuple would have $ST=n^2$. Thus the level set in the open positive orthant is a smooth submanifold.
+
+Maximize and minimize $F=\sum_i x_i^p/p$, with $F=\sum_i\log x_i$ at zero order. In either case $F$ is strictly increasing as a function of $P_p$, also for negative $p$. Both extrema exist. At each, there are multipliers $\lambda,\mu$ with
+\[
+ x_i^{p-1}=\lambda-\mu x_i^{-2},\qquad
+ G(v)=\lambda v-\mu,\quad G(v)=v^{(p+1)/2},\quad v=x_i^2.
+\]
+Since $G''(v)=(p^2-1)v^{(p-3)/2}/4$ has strict sign, there are at most two intersections. There must be two since the tuple is nonconstant. A tangency would preclude a second intersection. If either multiplier vanished, strict monotonicity of $G$ or of $G(v)/v$ would leave at most one intersection.
+
+The Hessian of $F-\lambda\sum_i x_i-\mu\sum_i x_i^{-1}$ at the critical point is diagonal with entries
+\[
+ \frac{2}{x_i}\bigl(G'(x_i^2)-\lambda\bigr).
+\]
+Indeed the gradient components are $(G(x_i^2)-\lambda x_i^2+\mu)/x_i^2$. If two entries coincide, the difference of the corresponding basis vectors is tangent to both constraints and is the velocity of a smooth curve on the level set. Along this curve the second derivative of $F$ equals the displayed Hessian applied twice to that velocity, since both constraints are constant and the Lagrangian gradient vanishes. For strictly convex $G$, the secant slope $\lambda$ lies strictly between the two derivatives. Thus the larger entry cannot repeat at a maximum, and the smaller cannot repeat at a minimum. Strict concavity reverses the roles.
+
+With $k$ larger entries put $a=k/n$, $1\le k<n$, and scale the smaller entry to one. The larger is $t>1$. The means are now $A=b+at$, $H=t/D$ and $P_p=M$, with
+\[
+ \frac{ST}{n^2}=\frac AH=1+ab\frac{(t-1)^2}{t}.
+\]
+The right side increases from one to infinity, with derivative $ab(1-t^{-2})$. Thus each multiplicity determines exactly one $t$ on the original level. Scaling by $S/[n(b+at)]$ restores both sums.
+
+Strict power mean comparison gives $\sgn(P_p-H)=\sgn(p+1)$. Indeed, apply strict Jensen to $y^{-p}$ at $y_i=1/x_i$ and take the $1/p$ power, reversing the comparison for $p<0$. For $p=0$ use strict concavity of $\log y$. Since $A>H$, the quotient decreases with $P_p$ on the relevant side of $H$. Thus on every level the minimum and maximum of $R$ correspond respectively to $a=c,d$ for $|p|>1$ and to $a=d,c$ for $|p|<1$. Each designated profile traverses all level ratios as $t$ varies.
+
+\section{Stationary points}
+Set $Y=(DM-t)/(t-1)^2=ab/R$. Its sign is constant and nonzero. The identities $M^p=U$ and $M'=at^{p-1}M^{1-p}$ hold even at $p=0$. Differentiating gives
+\[
+ (t-1)^3 Y'=(t+1)-CM^{1-p},\qquad
+ C=(bt+1+a)U-a(t-1)Dt^{p-1}.
+\]
+Expanding $C$ recovers the strictly positive four terms in Section~1. Put $W=CM^{1-p}/(t+1)$. Then $\sgn R'=\sgn(W-1)$. In particular, the stationary equation is \eqref{root}. Logarithmic differentiation gives
+\begin{align}
+ (\log W)'&=\frac{ab N}{(t+1)CU},\quad
+ N=b E_p(t)-at^{2p-1}E_p(1/t),\label{six}\\
+ E_p(t)&=(1-p)t^{p+1}+(1+p)t^{p-1}-2.\notag
+\end{align}
+Indeed $(t+1)[U C'+(1-p)at^{p-1}C]-UC$ expands to $ab$ times
+\[
+ -2b+a(p-1)t^{p-2}+b(p+1)t^{p-1}-a(p+1)t^p+b(1-p)t^{p+1}+2at^{2p-1}.
+\]
+After merging equal exponents, a nonzero sum of $m$ real powers has at most $m-1$ positive zeros counted with multiplicities. Divide by the lowest power, differentiate and apply Rolle's theorem inductively to any finite collection of zeros. This argument applies also at a multiple zero, since the functions are analytic on the positive axis. Thus $N$ gives at most five cut points unless it vanishes identically. At a cut point one must test \eqref{root} itself. We next exclude the identity and locate the necessary crossings without comparing unknown stationary values.
+
+\section{A crossing lemma}
+For $u=\log t>0$ let
+\[
+ J_r(u)=\int_0^u e^{r(u-v)}\sinh v\,dv
+       =\frac{e^{ru}-\cosh u-r\sinh u}{r^2-1}\quad(r\ne\pm1).
+\]
+The integral is positive and satisfies $J_r'=rJ_r+\sinh u$ with $J_r(0)=0$, verifying the formula. Substitution gives
+\[
+ E_p(t)=2(1-p^2)t^p J_{-p}(u),\qquad
+ t^{2p-1} E_p(1/t)=2(1-p^2)t^{p-1}J_p(u).
+\]
+Consequently
+\begin{equation}\label{sign}
+ Z_p(u)=e^{-u}\frac{J_p(u)}{J_{-p}(u)},\qquad
+ \sgn W'(t)=\sgn\bigl((1-p^2)(b-aZ_p(u))\bigr).
+\end{equation}
+Since $J_r(u)\sim u^2/2$ at zero, $Z_p(0+)=1$. At fixed $u>0$ the integral strictly increases in $r$, so $Z_p$ strictly increases in $p$. Direct substitution yields
+\begin{equation}\label{special}
+ Z_2(u)=\frac{2t+1}{t+2}<2,\qquad Z_3(u)=t.
+\end{equation}
+\begin{lemma}
+For $p<2$, $p\ne\pm1$, each $q\in(0,1)$ is crossed exactly once by $Z_p$ on the positive axis, from above. For $p\ge2$ the function increases strictly, to $2$ if $p=2$ and to infinity otherwise.
+\end{lemma}
+\begin{proof}
+For $r>0$, $r\ne1$ put $\ell_r=\log(J_r/J_{-r})$ and $L=\ell_r-2ru/3$. Both extend continuously to zero with value zero, and $\ell_r>0$ on the positive axis. As $u\to\infty$,
+\[
+ \frac{J_r}{J_{-r}}\sim\begin{cases}(1+r)/(1-r)&0<r<1,\\
+ 2 e^{(r-1)u}/(r-1)&r>1.
+ \end{cases}
+\]
+Indeed $J_{-r}\sim e^u/[2(1+r)]$ while $J_r$ has leading term $e^u/[2(1-r)]$ below one and $e^{ru}/(r^2-1)$ above one. The differential equation gives
+\[
+ J_rJ_r''-(J_r')^2=J_r(\cosh u-r\sinh u)-\sinh^2u=-e^{ru}J_{-r}.
+\]
+Subtracting the second logarithmic derivatives now yields
+\begin{equation}\label{curv}
+ L''=\ell_r''=\frac{e^{-ru}J_r}{J_{-r}^2}\bigl(1-\exp(-3L)\bigr).
+\end{equation}
+For $r<3$ the tail gives $L\to-\infty$. If $L$ were positive somewhere, its maximum on a sufficiently long interval starting at zero would be positive and interior, contrary to \eqref{curv}. Thus $L\le0$ and $\ell_r$ is concave. For $r>3$ the tail gives $L\to+\infty$ and the same argument with a negative minimum implies $L\ge0$ and convexity. At $r=3$, \eqref{special} gives $L=0$.
+
+For $p<0$ put $r=-p$. A positive concave function on the positive half-line cannot have a negative secant slope, since later slopes could only decrease. A positive convex function starting at zero is increasing. Hence $-u-\ell_r=\log Z_p$ decreases strictly to $-\infty$. At $p=0$ it equals $-u$.
+
+For $0<p<2$, $p\ne1$, the concave function $\ell_p-u$ starts at zero and tends to $-\infty$. At a negative level the secant slope from zero is negative and bounds every subsequent slope from above. This proves the stated crossing. For $2<p<3$ the same function tends to $+\infty$, so concavity precludes any nonpositive secant slope. For $p>3$, the nonnegative convex $L$ starts at zero and is nondecreasing. Adding $(2p/3-1)u$ gives strict increase to infinity. Equation~\eqref{special} covers $2,3$.
+\end{proof}
+In particular $Z_p$ is never constant, so $N$ cannot vanish identically.
+\section{Selecting the extremum}
+The extension has $W(1)=1$. Reading the leading terms gives
+\begin{equation}\label{endW}
+ W(\infty)=\begin{cases}
+ (2-a)a^{1/p}&p>1,\\
+ +\infty&0\le p<1,\\
+ b^{1+1/p}&p<0,\ p\ne-1.
+ \end{cases}
+\end{equation}
+Indeed $C\sim a(1+b)t^p$ above order one and $C\sim b^2t$ below. For $p=0$ we obtain $W\sim b^2t^a$. The negative-order limit is below one for $p<-1$ and above one for $-1<p<0$. For $p>1$ it exceeds one precisely when $p>\gamma_a$. The inequalities for the thresholds follow from $a(2-a)<1$ and
+\[
+ a(2-a)^2-1=(a-1)(a^2-3a+1)
+\]
+since $c\le1/3$ and $d\ge2/3$.
+
+\paragraph{One large entry.}
+Here $a=c$ and $b/a=n-1\ge2$. For $p\le2$ we have $Z_p\le Z_2<2$. By \eqref{sign}, $W$ increases strictly for $-1<p<1$ and decreases strictly for $p<-1$ or $1<p\le2$. For $p>2$, $Z_p$ increases from one to infinity. Thus $W$ decreases and then increases, strictly on both intervals. By \eqref{endW} there is a unique crossing of one in $t>1$ precisely when $p>\gamma_c$. It is upward, giving a strict minimum of $R$.
+
+\paragraph{One small entry.}
+Here $a=d$ and $b/a=1/(n-1)<1$. For $p\ge2$ we have $Z_p>1$, hence $W$ strictly increases. Below two, $Z_p$ crosses $b/a$ once downward. For $-1<p<1$, $W$ decreases and then increases to a limit above one, giving a unique strict minimum of $R$. For $p<-1$ or $1<p<2$, $W$ increases and then decreases. It crosses one downward precisely for $p<-1$ or $1<p<\gamma_d$, giving a unique strict maximum of $R$.
+
+At either threshold the final strict monotonicity toward one excludes a finite return. A turning point of $W$ has already moved strictly away from one. Every required root is therefore simple. For a branch with a root, $W-1$ at $1+2^{-j}$ and $2^j$ has opposite signs for every sufficiently large integer $j$. This brackets the root with finitely many trials using exact comparisons. The classification presupposes exact parameter inequalities. It makes no claim that equality to a threshold can be decided from finite precision data.
+
+At a root, $M=(t+1)U/C$. The identity
+\[
+ D(t+1)U-tC=ab(t-1)(t^{p+1}-1)
+\]
+in $R=ab(t-1)^2/(DM-t)$ gives precisely $I_a$ in \eqref{root}, with nonzero denominator.
+
+\section{Boundary and equality}
+\paragraph{The constant tuple.}
+Normalize $A=1$, write $x_i=1+e_i$, and set $v=n^{-1}\sum_i e_i^2>0$, $\delta=\max_i |e_i|$. Since $\sum_i e_i=0$, $n^{-1}\sum_i|e_i|^3\le\delta v$ and $v^2\le\delta^2v$, Taylor expansion yields, uniformly in the direction for fixed $p$,
+\[
+ P_p=1+(p-1)v/2+O_p(\delta v),\quad
+ H=1-v+O(\delta v),\qquad R\longrightarrow\frac{2}{p+1}.
+\]
+For $p=0$ expand $\log(1+e_i)$ before exponentiation. For other orders expand the powers before taking the outer power. The two profiles leave the center in opposite directions by \eqref{sign}, so this limit lies strictly between the bounds.
+
+\paragraph{Positive orders.}
+Dividing the tuple by $t$ gives $R\to B_a$ as $t\to\infty$. On any zero face let $s=m/n$ where $1\le m<n$ entries are positive, and let a subscript $+$ denote means over these entries alone. Then
+\[
+ R=B_s A_+/P_{p,+},\qquad
+ \begin{cases}
+ B_c\le R\le B_s\le B_d & p>1,\\
+ B_d\le B_s\le R\le B_c & 0<p<1 .
+ \end{cases}
+\]
+The comparison with $B_s$ is power mean comparison, with equality exactly for equal positive entries. The comparison with $B_c$ follows by comparing $(\sum x_i)^p$ with $\sum x_i^p$, with equality exactly for one positive entry. Equality with $B_d$ requires $m=n-1$ equal positive entries.
+
+\paragraph{Arbitrary rates of approach.}
+At fixed positive sum, the smallest entry $m_0$ satisfies $m_0\le H\le nm_0$. As $H\to0$, compactness of the closed simplex puts every subsequential limit on a nontrivial zero face. For $p>0$ the ratio is continuous there. For $p=0$ the geometric mean tends to zero and for $p<0$ we have $0<P_p\le n^{-1/p}m_0\to0$. Thus $A-H\to A>0$ while the denominator tends to zero with the sign of $p+1$. Explicitly, along $(t,1,\ldots,1)$,
+\[
+ R\sim ct^{1-c}\quad(p=0),\qquad
+ R\sim\frac{cd\,t}{d^{1+1/p}-1}\quad(p<0,\ p\ne-1).
+\]
+This supplies admissible sequences for both infinite endpoints.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{main}]
+On each level the designated profile bounds the corresponding side. A profile with an interior extremum improves strictly on both endpoint limits. Otherwise strict monotonicity puts the required bound at infinity. The zero faces obey the same bounds and realize the indicated $B_a$. Positive equality forces equality first on the level and then on its designated profile. These alternatives give precisely Table~\ref{tab} and the stated equality cases.
+\end{proof}
+
+\paragraph{Contributions.}
+Bowen Zuo provided the ideas, decisions and methods and coordinated the research. Xiaojuan Luo oversaw the research direction. AI assisted with code and related work.
+
+\begin{thebibliography}{1}
+\bibitem{A} Y. N. Aliyev, N. N. Aliyeva and Z. E. Guliyeva,
+\emph{Optimal bounds for the ratio of differences of quadratic, arithmetic, and harmonic means},
+\href{https://arxiv.org/abs/2607.24123v1}{arXiv:2607.24123v1}, 27 July 2026.
+\end{thebibliography}
+\end{document}

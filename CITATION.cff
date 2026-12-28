@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+type: software
+message: "Cite the accompanying paper and this version of the formal proof."
+title: "Sharp bounds for a ratio of power mean differences with harmonic reference"
+version: 1.0.0
+authors:
+  - given-names: Bowen
+    family-names: Zuo
+    affiliation: East China University of Science and Technology
+    email: blackwhitez246@gmail.com
+  - given-names: Xiaojuan
+    family-names: Luo
+    affiliation: East China University of Science and Technology
+    email: luoxj@ecust.edu.cn
+license: Apache-2.0
